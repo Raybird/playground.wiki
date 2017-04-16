@@ -1,2 +1,2 @@
-*[[Home]]
-*[[Default]]
+* [[Home]]
+* [[Default]]
