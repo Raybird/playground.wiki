@@ -1,2 +1,2 @@
 * [[Home]]
-* [[Default]]
+* [[Get default nginx.conf]]
