@@ -3,7 +3,7 @@
 ##
 For bash tool
 
-## nignx
+## nginx
 
 `./dev nginx-bash ls /etc/nginx`
 ```
